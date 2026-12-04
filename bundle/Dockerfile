@@ -104,6 +104,8 @@ ARG ODH_RHAII_DASHBOARD_GIT_URL=
 ARG ODH_RHAII_DASHBOARD_GIT_COMMIT=
 ARG ODH_EVAL_HUB_LM_EVAL_GIT_URL=
 ARG ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT=
+ARG ODH_EVAL_HUB_PROMPTFOO_GIT_URL=
+ARG ODH_EVAL_HUB_PROMPTFOO_GIT_COMMIT=
 
 # Core bundle labels.
 LABEL operators.operatorframework.io.bundle.mediatype.v1=registry+v1
@@ -222,7 +224,9 @@ LABEL \
       odh-rhaii-dashboard.git.url="${ODH_RHAII_DASHBOARD_GIT_URL}" \
       odh-rhaii-dashboard.git.commit="${ODH_RHAII_DASHBOARD_GIT_COMMIT}" \
       odh-eval-hub-lm-eval.git.url="${ODH_EVAL_HUB_LM_EVAL_GIT_URL}" \
-      odh-eval-hub-lm-eval.git.commit="${ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT}"
+      odh-eval-hub-lm-eval.git.commit="${ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT}" \
+      odh-eval-hub-promptfoo.git.url="${ODH_EVAL_HUB_PROMPTFOO_GIT_URL}" \
+      odh-eval-hub-promptfoo.git.commit="${ODH_EVAL_HUB_PROMPTFOO_GIT_COMMIT}"
 
 LABEL com.redhat.component="odh-operator-bundle" \
       description="odh-operator-bundle" \
